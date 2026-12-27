@@ -1,0 +1,9 @@
+relationships=10 | endpoints and notes verified
+effective=20260111 | as_of=20260112 | owner=B
+effective=20260111 | as_of=20260111 | owner=A
+effective=20260109 | as_of=20260112 | owner=A
+effective=20260110 | as_of=20260112 | owner=B
+tie | highest ID=Y | reversed order=X
+before first assignment | no eligible event
+postponement | observed=B | required=A | unsupported
+backdated replacement | observed=B | required=C | unsupported
