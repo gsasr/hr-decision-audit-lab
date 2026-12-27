@@ -1,0 +1,2 @@
+Application | n=20 | A=60% | B=60% | difference()=0.00
+Person | n=10 | A=60% | B=100% | difference()=0.40
