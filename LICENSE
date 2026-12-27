@@ -1,0 +1,56 @@
+HR Decision Audit Lab
+Copyright (c) 2026 Gabriel Santa Rosa
+
+English
+
+Different licenses apply to different parts of this repository. The mapping
+below covers the project's own material to the extent rights apply.
+
+MIT License (SPDX identifier MIT) — see LICENSE-MIT.txt
+  * Software, tests and tools (*.py), Cypher queries (*.cypher), and
+    executable code examples embedded in the documentation.
+  * Configuration and dependency lists (.gitattributes, .gitignore,
+    requirements.txt).
+
+Creative Commons Attribution 4.0 International (SPDX identifier CC-BY-4.0)
+— see LICENSE-CC-BY-4.0.txt
+  * README.md, README.pt-BR.md and docs/reproduction.md, except code.
+  * Synthetic datasets (*.csv), figures (docs/figures/*.svg) and the
+    original presentation of recorded examples (experiments/*/expected.txt).
+  * https://creativecommons.org/licenses/by/4.0/
+
+For code, retain the copyright and permission notices as specified in the
+MIT License. For shared material under CC BY 4.0, credit Gabriel Santa Rosa
+and HR Decision Audit Lab, link to the source and license where practicable,
+and identify modifications. Do not imply endorsement. The full license
+texts govern. No rights are claimed over facts or ideas as such.
+
+Third-party software, dependencies and external resources remain subject
+to their own terms. The license texts themselves are excluded from this map.
+
+Português do Brasil
+
+Cada licença se aplica a uma parte do projeto. A divisão abaixo abrange
+os materiais autorais do projeto na medida em que houver direitos aplicáveis.
+
+Licença MIT (identificador SPDX MIT) — ver LICENSE-MIT.txt
+  * Software, testes e ferramentas (*.py), consultas Cypher (*.cypher) e
+    exemplos de código executável incluídos na documentação.
+  * Configuração e listas de dependências (.gitattributes, .gitignore,
+    requirements.txt).
+
+Creative Commons Atribuição 4.0 Internacional (identificador SPDX CC-BY-4.0)
+— ver LICENSE-CC-BY-4.0.txt
+  * README.md, README.pt-BR.md e docs/reproduction.md, exceto o código.
+  * Dados sintéticos (*.csv), figuras (docs/figures/*.svg) e a apresentação
+    autoral dos exemplos de saída (experiments/*/expected.txt).
+  * https://creativecommons.org/licenses/by/4.0/deed.pt-br
+
+Para o código, preserve os avisos de direitos autorais e de permissão conforme
+a MIT. Ao compartilhar materiais sob CC BY 4.0, credite Gabriel Santa Rosa
+e HR Decision Audit Lab, inclua os links da fonte e da licença quando viável
+e identifique alterações. Não sugira endosso. Prevalecem os textos integrais
+das licenças. Nenhum direito é reivindicado sobre fatos ou ideias em si.
+
+Software de terceiros, dependências e recursos externos seguem seus próprios
+termos. Os textos das licenças ficam fora desta divisão.
