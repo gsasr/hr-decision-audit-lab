@@ -1,0 +1,8 @@
+.venv/
+.hydra/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+*.log
+.DS_Store
