@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="272" viewBox="0 0 960 272" role="img" aria-labelledby="title desc">
+<title id="title">Two applications per person</title>
+<desc id="desc">Applications 6/10 (A), 6/10 (B). People with at least one positive outcome 3/5 (A), 5/5 (B).</desc>
+<rect width="960" height="272" rx="16" fill="#F1F6F9"/>
+<rect x="753" y="13" width="192" height="188" rx="12" fill="#D5EFEA"/>
+<g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+<text x="65" y="46" text-anchor="middle" font-size="19" font-weight="700" fill="#465F77">Group</text>
+<text x="323" y="46" text-anchor="middle" font-size="19" font-weight="700" fill="#465F77">Two applications per person</text>
+<text x="649" y="46" text-anchor="middle" font-size="19" font-weight="700" fill="#465F77">Applications</text>
+<text x="849" y="46" text-anchor="middle" font-size="19" font-weight="700" fill="#006E69">People</text>
+<text x="65" y="105" text-anchor="middle" font-size="30" font-weight="600" fill="#132F4B">A</text>
+<rect x="117" y="71" width="76" height="48" rx="11" fill="#FFFFFF" stroke="#CCDBE4"/>
+<circle cx="140" cy="95" r="12" fill="#006E69"/>
+<path d="M135 95 l3.5 3.5 7 -7" fill="none" stroke="white" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="170" cy="95" r="12" fill="#006E69"/>
+<path d="M165 95 l3.5 3.5 7 -7" fill="none" stroke="white" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="201" y="71" width="76" height="48" rx="11" fill="#FFFFFF" stroke="#CCDBE4"/>
+<circle cx="224" cy="95" r="12" fill="#006E69"/>
+<path d="M219 95 l3.5 3.5 7 -7" fill="none" stroke="white" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="254" cy="95" r="12" fill="#006E69"/>
+<path d="M249 95 l3.5 3.5 7 -7" fill="none" stroke="white" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="285" y="71" width="76" height="48" rx="11" fill="#FFFFFF" stroke="#CCDBE4"/>
+<circle cx="308" cy="95" r="12" fill="#006E69"/>
+<path d="M303 95 l3.5 3.5 7 -7" fill="none" stroke="white" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="338" cy="95" r="12" fill="#006E69"/>
+<path d="M333 95 l3.5 3.5 7 -7" fill="none" stroke="white" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="369" y="71" width="76" height="48" rx="11" fill="#FFFFFF" stroke="#CCDBE4"/>
+<circle cx="392" cy="95" r="11" fill="white" stroke="#8AA0B1" stroke-width="2"/>
+<path d="M388 95 h8" fill="none" stroke="#667C8B" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="422" cy="95" r="11" fill="white" stroke="#8AA0B1" stroke-width="2"/>
+<path d="M418 95 h8" fill="none" stroke="#667C8B" stroke-width="2.2" stroke-linecap="round"/>
+<rect x="453" y="71" width="76" height="48" rx="11" fill="#FFFFFF" stroke="#CCDBE4"/>
+<circle cx="476" cy="95" r="11" fill="white" stroke="#8AA0B1" stroke-width="2"/>
+<path d="M472 95 h8" fill="none" stroke="#667C8B" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="506" cy="95" r="11" fill="white" stroke="#8AA0B1" stroke-width="2"/>
+<path d="M502 95 h8" fill="none" stroke="#667C8B" stroke-width="2.2" stroke-linecap="round"/>
+<text x="615" y="104" text-anchor="middle" font-size="22" font-weight="500" fill="#132F4B">6/10</text>
+<text x="684" y="104" text-anchor="middle" font-size="26" font-weight="700" fill="#132F4B">60%</text>
+<text x="815" y="104" text-anchor="middle" font-size="22" font-weight="500" fill="#006E69">3/5</text>
+<text x="884" y="104" text-anchor="middle" font-size="26" font-weight="700" fill="#006E69">60%</text>
+<text x="65" y="174" text-anchor="middle" font-size="30" font-weight="600" fill="#132F4B">B</text>
+<rect x="117" y="140" width="76" height="48" rx="11" fill="#FFFFFF" stroke="#CCDBE4"/>
+<circle cx="140" cy="164" r="12" fill="#006E69"/>
+<path d="M135 164 l3.5 3.5 7 -7" fill="none" stroke="white" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="170" cy="164" r="12" fill="#006E69"/>
+<path d="M165 164 l3.5 3.5 7 -7" fill="none" stroke="white" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="201" y="140" width="76" height="48" rx="11" fill="#FFFFFF" stroke="#CCDBE4"/>
+<circle cx="224" cy="164" r="12" fill="#006E69"/>
+<path d="M219 164 l3.5 3.5 7 -7" fill="none" stroke="white" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="254" cy="164" r="11" fill="white" stroke="#8AA0B1" stroke-width="2"/>
+<path d="M250 164 h8" fill="none" stroke="#667C8B" stroke-width="2.2" stroke-linecap="round"/>
+<rect x="285" y="140" width="76" height="48" rx="11" fill="#FFFFFF" stroke="#CCDBE4"/>
+<circle cx="308" cy="164" r="12" fill="#006E69"/>
+<path d="M303 164 l3.5 3.5 7 -7" fill="none" stroke="white" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="338" cy="164" r="11" fill="white" stroke="#8AA0B1" stroke-width="2"/>
+<path d="M334 164 h8" fill="none" stroke="#667C8B" stroke-width="2.2" stroke-linecap="round"/>
+<rect x="369" y="140" width="76" height="48" rx="11" fill="#FFFFFF" stroke="#CCDBE4"/>
+<circle cx="392" cy="164" r="12" fill="#006E69"/>
+<path d="M387 164 l3.5 3.5 7 -7" fill="none" stroke="white" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="422" cy="164" r="11" fill="white" stroke="#8AA0B1" stroke-width="2"/>
+<path d="M418 164 h8" fill="none" stroke="#667C8B" stroke-width="2.2" stroke-linecap="round"/>
+<rect x="453" y="140" width="76" height="48" rx="11" fill="#FFFFFF" stroke="#CCDBE4"/>
+<circle cx="476" cy="164" r="12" fill="#006E69"/>
+<path d="M471 164 l3.5 3.5 7 -7" fill="none" stroke="white" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="506" cy="164" r="11" fill="white" stroke="#8AA0B1" stroke-width="2"/>
+<path d="M502 164 h8" fill="none" stroke="#667C8B" stroke-width="2.2" stroke-linecap="round"/>
+<text x="615" y="173" text-anchor="middle" font-size="22" font-weight="500" fill="#132F4B">6/10</text>
+<text x="684" y="173" text-anchor="middle" font-size="26" font-weight="700" fill="#132F4B">60%</text>
+<text x="815" y="173" text-anchor="middle" font-size="22" font-weight="500" fill="#006E69">5/5</text>
+<text x="884" y="173" text-anchor="middle" font-size="26" font-weight="700" fill="#006E69">100%</text>
+<path d="M30 211 H930" stroke="#CADAE2"/>
+<circle cx="47" cy="240" r="12" fill="#006E69"/>
+<path d="M42 240 l3.5 3.5 7 -7" fill="none" stroke="white" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="69" y="246" text-anchor="start" font-size="18" font-weight="500" fill="#465F77">Advanced</text>
+<circle cx="196" cy="240" r="11" fill="white" stroke="#8AA0B1" stroke-width="2"/>
+<path d="M192 240 h8" fill="none" stroke="#667C8B" stroke-width="2.2" stroke-linecap="round"/>
+<text x="218" y="246" text-anchor="start" font-size="18" font-weight="500" fill="#465F77">Did not advance</text>
+<text x="921" y="246" text-anchor="end" font-size="18" font-weight="600" fill="#006E69">People with at least one positive outcome</text>
+</g></svg>
